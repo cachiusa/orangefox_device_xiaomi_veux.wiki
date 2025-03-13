@@ -1,0 +1,3 @@
+- Usually happens on MIUI/HyperOS ROM
+  - https://source.android.com/docs/security/features/verifiedboot/boot-flow#no-valid-os-found
+- Patch your `vbmeta.img`. Reboot to bootloader mode and flash with fastboot
