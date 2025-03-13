@@ -1,4 +1,5 @@
-## If your device is running MIUI/HyperOS, you're looking at the wrong guide. Read this instead.
+If your device is running MIUI/HyperOS, you're looking at the wrong section. [Read this instead](https://github.com/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-II).
+
 ## Installation - From Existing/AOSP Recovery
 1. Download the OrangeFox zip file to your device
 2. Reboot to your Custom Recovery
