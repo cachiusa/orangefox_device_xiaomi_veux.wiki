@@ -1,6 +1,7 @@
 ## Notice
 * Your warranty is now void.
 * [Positron Kernel](https://t.me/PositronKernel) is NOT COMPATIBLE with this custom recovery (unless it is built without `CONFIG_INITRAMFS_FORCE`). Do not install such kernel on this recovery, you WILL soft brick the device doing so.
+* Also read the notes of each build
 
 ## Identify your variant
 |Variant|Current ROM|Note|
