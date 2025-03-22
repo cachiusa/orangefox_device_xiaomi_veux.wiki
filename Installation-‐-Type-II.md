@@ -1,5 +1,5 @@
 If you have AOSP ROM installed, you are reading the wrong guide
-# Installation
+## Installation - boot
 1. Backup the required partitions, using [this guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Backup)
 2. Verify if the backup is working by flashing the images in fastboot
 3. Make sure you have [JDK11+](https://www.oracle.com/java/technologies/downloads/#java17) and [Python3](https://www.python.org/downloads/).
@@ -14,9 +14,12 @@ If you have AOSP ROM installed, you are reading the wrong guide
         cd Android_boot_image_editor
 
 6. Put your boot.img to current directory, then start gradle 'unpack' task:
+* Rename this file to `boot.img`
 * Linux/Mac: `./gradlew unpack`
 * Windows: `.\gradlew.bat unpack`
-7. Move the `ramdisk` file from earlier to `build/unzip_boot`
+7. Download `boot_ramdisk` file 
+* Rename this file to `ramdisk`
+* Move it to `build/unzip_boot`
 8. Pack the boot.img again
 * Linux/Mac: `./gradlew pack`
 * Windows: `.\gradlew.bat pack`
