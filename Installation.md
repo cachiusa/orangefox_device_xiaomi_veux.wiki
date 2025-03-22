@@ -1,5 +1,5 @@
 ## Important notes
-* Read the build notes, and make sure you read it every time a new build is released.
+* Read the build notes. Always read it every time a new build is released.
 * Your warranty is now void.
 * Do not flash [Positron Kernel](https://t.me/PositronKernel) on this recovery, you WILL soft brick the device doing so. 
   * If you are using this kernel, do not use this custom recovery
@@ -8,7 +8,7 @@
 
 ## Instructions
 1. [Backup](/cachiusa/orangefox_device_xiaomi_veux/wiki/Backup). Do this on a computer
-2. Identify your variant
+2. Identify your variant 
 
 |Variant|Current ROM|Note|
 |---|---|---|
