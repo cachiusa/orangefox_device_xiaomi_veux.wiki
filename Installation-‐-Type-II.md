@@ -1,4 +1,5 @@
-If you have AOSP ROM installed, you are reading the wrong guide
+If your device is running AOSP, you're looking at the wrong section. [Read this instead](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-I).
+
 ## Installation - boot
 1. Backup the required partitions, using [this guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Backup)
 2. Verify if the backup is working by flashing the images in fastboot
@@ -17,7 +18,7 @@ If you have AOSP ROM installed, you are reading the wrong guide
 * Rename this file to `boot.img`
 * Linux/Mac: `./gradlew unpack`
 * Windows: `.\gradlew.bat unpack`
-7. Download `boot_ramdisk` file 
+7. Download `.cpio` file from Releases
 * Rename this file to `ramdisk`
 * Move it to `build/unzip_boot`
 8. Pack the boot.img again
