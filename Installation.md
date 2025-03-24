@@ -8,10 +8,11 @@
 
 ## Instructions
 1. [Backup](/cachiusa/orangefox_device_xiaomi_veux/wiki/Backup). Do this on a computer
-2. Identify your variant 
+2. Find your variant and download the provided file
+3. The rest of this guide depends on your variant
 
 |Variant|Current ROM|Note|
 |---|---|---|
-|[Type I](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-I)<br>(vendor_boot)|AOSP (2024 and later builds)|https://xdaforums.com/t/vendor_boot-roms.4575777|
-|[Type II](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-II)<br>(boot)|MIUI/HyperOS<br>Ports & mods|Disable VBMeta verification before flashing|
+|Type I<br>(vendor_boot)|AOSP (2024 and later builds)|[Install guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-I)|
+|Type II<br>(boot)|MIUI/HyperOS<br>Ports & mods|[Install guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-II)|
 
