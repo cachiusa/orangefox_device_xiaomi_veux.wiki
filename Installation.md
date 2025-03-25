@@ -11,7 +11,7 @@
 2. Find your variant and download the provided file
 3. The rest of this guide depends on your variant
 
-|Variant|Current ROM|Note|
+|Variant|Compatible with|Note|
 |---|---|---|
 |Type I<br>(vendor_boot)|AOSP (2024 and later builds)|[Install guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-I)|
 |Type II<br>(boot)|MIUI/HyperOS<br>Ports & mods|[Install guide](/cachiusa/orangefox_device_xiaomi_veux/wiki/Installation-%E2%80%90-Type-II)|
